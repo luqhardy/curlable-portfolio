@@ -82,10 +82,6 @@ const infoLines = [
 	"\x1b[1;30m███\x1b[1;31m███\x1b[1;32m███\x1b[1;33m███\x1b[1;34m███\x1b[1;35m███\x1b[1;36m███\x1b[1;37m███\x1b[0m"
 ];
 
-// Pre-compute the portfolio string outside the fetch handler for performance.
-// 1. Split the ASCII art into lines
-// 2. Remove excessive trailing braille spaces (U+2800) and standard spaces
-// 3. Pad to a fixed width so the text aligns perfectly
 const cliPortfolio = '\n' + rawAscii.split('\n').map((line, i) => {
 	const cleanLine = line.replace(/[⠀\s]+$/, '');
 	const info = infoLines[i - 10] || ''; // Start text offset at line 10
