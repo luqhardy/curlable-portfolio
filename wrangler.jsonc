@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "curlable-portfolio",
+	"main": "src/index.ts",
+	"compatibility_date": "2024-04-26",
+	"observability": {
+		"enabled": true
+	},
+	"routes": [
+		{
+			"pattern": "luqmanhadi.com/*",
+			"zone_name": "luqmanhadi.com"
+		},
+		{
+			"pattern": "curl.luqmanhadi.com/*",
+			"zone_name": "luqmanhadi.com"
+		}
+	]
+}
